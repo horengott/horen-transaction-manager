@@ -2,10 +2,18 @@ spring:
   application:
     name: horen-transaction-manager
 
+  config:
+    import: "optional:file:./.env[.properties]"
+
+  threads:
+    virtual:
+      enabled: true
+
 banking:
   bbva:
     base-url: https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BBVA/v1.1
     oauth-url: https://apis-i.redsys.es:20443/psd2/xs2a/api-oauth-xs2a/services/rest/BBVA
+
   caixabank:
     base-url: https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/caixabank/v1.1
     oauth-url: https://apis-i.redsys.es:20443/psd2/xs2a/api-oauth-xs2a/services/rest/caixabank
