@@ -39,6 +39,8 @@ build/
 *.p12
 *.pfx
 *.jks
+.env
+!.env.example
 
 # Logs
 *.log
