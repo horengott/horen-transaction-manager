@@ -22,14 +22,14 @@ public class Transaction {
     private Account account;
     private String externalTransactionId;
 
-    @Column(precision = 19, scale = 4)
+    @Column(precision = 19, scale = 4, nullable = false)
     private BigDecimal amount;
 
-    @Column(length = 3)
+    @Column(length = 3, nullable = false)
     private String currency;
 
     @Enumerated(EnumType.STRING)
-    @Column()
+    @Column(nullable = false)
     private TransactionDirection direction;
 
     @Enumerated(EnumType.STRING)
